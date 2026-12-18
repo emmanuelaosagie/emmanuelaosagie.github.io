@@ -1,0 +1,211 @@
+<!doctype html><html lang="en"><head><title>Workday Hour Logging Redesign| Emmanuela Osagie</title><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Newsreader:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet"><link rel="stylesheet" href="styles.css">
+
+</head><body>
+ 
+<div class="p-hero band forest" style="padding:0"><header class="wrap"><nav class="nav" aria-label="Main"><a class="logo" href="index.html">Emmanuela Osagie</a><ul><li><a href="index.html#work" aria-current="page">Work</a></li><li><a href="about.html">About</a></li></ul></nav></header>
+<div class="wrap" style="padding-top:24px;padding-bottom:72px"><h1>Redesigning Workday's Hour Logging Feature</h1>
+<p class="lede">A smart-suggestion feature that turns weekly time entry for hourly workers into a single confirmation.</p>
+<dl class="facts">
+    <dl class="facts"><div><dt>Team</dt><dd>5-person collaboration</dd></div><div><dt>Deliverables</dt><dd>Idea ranking, value flow models, lo-fi and mid-fi mockups of a smart-suggestion feature for the Workday mobile app, and a final pitch</dd></div><div><dt>Timeline</dt><dd>3 weeks</dd></div></dl></div></div>
+<main>
+ 
+    <!-- team, spe -->
+
+
+<section class="band"><div class="wrap cols"><div>
+    <h2>The problem</h2>
+    <p>Workers log hours in Workday every week, and managers and payroll supervisors approve them. Even when someone works the same shift every week, they re-enter 
+        identical hours by hand, and the process is slow and repetitive. Managers review dozens of timesheets and have to catch small input errors, which can delay payroll.</p>
+    <p>Workday has 75M+ users, and entering hours takes around 5 minutes.</p>
+    <div class="quote" style="margin-top:24px;font-size:1.2rem">How might we reduce repetitive time entry for employees while improving payroll accuracy and operational efficiency for organizations?</div>
+
+    </div> <div>
+        <h2>Who it's for</h2>
+    <ul class="list">
+        <li>Student workers with steady weekly shifts, like TAs and tour guides</li>
+        <li>Hourly workers who are tired of re-entering the same shifts every week</li>
+        <li>Companies who want to decrease the amount of errors in hours each week</li>
+        <li>Managers who want accurate hours sooner</li>
+    </ul>
+    
+    </div></div>
+</section>
+
+<!-- HOW LOGGING WORKS TODAY -->
+
+<section class="band mist"><div class="wrap"><h2>How logging works today</h2>
+<p class="text">Logging one shift on the Workday mobile app takes ten screens: open the Apps menu, find Enter Time, pick a day, add a new entry, set the start and end times with a clock picker, choose an out reason, pick the position, and submit.</p>
+<div class="pair"><figure class="figure"><div class="ph">
+
+<span>Existing Workday time entry flow, part 1</span><img src="port_photos/existing_1.png" alt="Existing Workday time entry flow, part 1"></div><figcaption>Part 1: from the home screen to setting the start time.</figcaption></figure><figure class="figure"><div class="ph">
+<span>Existing Workday time entry flow, part 2</span><img src="port_photos/existing_2.png" alt="Existing Workday time entry flow, part 2"></div><figcaption>Part 2: end time, position, and submit.</figcaption></figure></div></div></section>
+
+<!-- PICKING THE IDEA -->
+
+<section class="band mint"><div class="wrap"><h2>Picking the idea</h2>
+
+<p class="text">Each of us brainstormed adaptive interfaces for apps we use. Across the team we analyzed twelve 
+    ideas, including Beli, Spotify, Venmo and Zelle, Slack, Google Maps bus tracking, Indeed, and CMU's CBORD. 
+    For each one we documented the trigger, the inference the system makes, how often people would see it, what 
+    happens when it's wrong, and who benefits.</p>
+<p class="text">I brought the Workday idea. We scored every idea out of 5 on three things (5 is best): financial 
+    viability, technical feasibility, and desirability.</p>
+<div class="tbl"><table>
+    <thead><tr><th>Idea</th>
+        <th>Financial</th>
+        <th>Technical</th>
+        <th>Desire</th>
+        <th>Total</th></tr></thead><tbody>
+<tr class="pick">
+    <td>Workday time tracking</td><td>4</td><td>5</td><td>5</td><td>14</td></tr>
+<tr>
+    <td>US Foods</td><td>5</td><td>5</td><td>4</td><td>14</td></tr>
+<tr>
+    <td>Instagram Reels</td><td>5</td><td>5</td><td>4</td><td>14</td></tr>
+<tr>
+    <td>Google Maps</td><td>4</td><td>5</td><td>4</td><td>13</td></tr></tbody></table></div>
+
+<p class="text" style="margin-top:24px"><strong>Why Workday</strong>: Instagram Reels was easy to build but wouldn't improve efficiency much. Most of us didn't know the US Foods interface well enough to see the value. Between Google Maps and Workday, Workday was the more unique idea and a real pain point for workers.</p>
+<div class="cols" style="margin-top:28px"><div><h3>Who benefits most</h3><ul class="list"><li>People who work consistent hours</li><li>Hourly employees</li><li>Organizations with large hourly workforces, like schools payrolling TAs and tour guides</li></ul></div>
+<div><h3>Scoring notes</h3><p>I scored financial viability a 4 because a wrong suggestion could cost someone money. Technical feasibility got a 5 because the feature suits long-term users with steady shifts. Desirability got a 5 because it saves so many people time.</p></div></div></div></section>
+ 
+<!-- THE IDEA -->
+
+<section class="band"><div class="wrap"><h2>The idea</h2>
+<p class="text">After a few weeks, Workday learns the hours a person usually works and suggests them.</p>
+<ol class="steps">
+    <li>Users log their daily hours weekly, as they do now.</li>
+    <li>After a few weeks, the system infers what each day usually looks like from past entries.</li>
+    <li>When the user opens Workday, it offers an auto-filled suggestion for each day, with Accept, Edit, or Accept All.</li>
+    <li>If Workday got a day wrong, the user edits just that day, or rejects the suggestion and enters hours the usual way.</li>
+</ol>
+
+<div class="quote" style="margin-top:32px">"Recommended shift: 2:00 PM to 6:00 PM, same as your last 
+    4 Tuesdays." One tap on Confirm takes 2 seconds instead of 30.</div></div></section>
+ 
+
+<!-- WHO GETS VALUE -->
+
+<section class="band mist"><div class="wrap"><h2>Who gets value</h2>
+
+<p class="text">By automating time entry through pattern recognition, Workday reduces manual input and 
+    increases accuracy for hourly workers. Companies reduce payroll errors, and workers save time on repetitive 
+    admin. I mapped the flow of data and value before and after the feature.</p>
+<div class="pair"><figure class="figure"><div class="ph">
+    <span>Value model before the feature</span><img src="port_photos/before_valmodel.png" alt="Value model before the feature"></div><figcaption>Before: workers enter everything by hand.</figcaption></figure>
+<figure class="figure"><div class="ph">
+    <span>Value model after the feature</span><img src="port_photos/after_valmodel.png" alt="Value model after the feature"></div><figcaption>After: an AI recommendation gives workers an autofilled punch card.</figcaption></figure></div>
+<figure class="figure"><div class="ph">
+    <span>Broader value model with the feature</span><img src="port_photos/broad_valmodel.png" alt="Broader value model with the feature"></div><figcaption>The broader model: more users and more data for Workday, easier tools for workers and managers, and revenue from businesses.</figcaption></figure></div></section>
+ 
+
+<!-- FIXING THE CURRENT FLOW -->
+
+<section class="band"><div class="wrap"><h2>Fixing the current flow</h2>
+<div class="cols" style="grid-template-columns:repeat(2,1fr)">
+    <div>
+    <h3>Unclear workflow</h3>
+        <p>Now a guided, step-based flow that shows progress.</p></div>
+    <div>
+    <h3>Too many clicks</h3>
+        <p>Click compression: one tap accepts a suggestion.</p></div>
+    <div>
+    <h3>Cognitive overload</h3>
+        <p>Small, digestible steps with progressive disclosure.</p></div>
+    <div>
+    <h3>Poor visual hierarchy</h3>
+        <p>Size, color, and spacing that highlight the primary action.</p>
+</div></div></div></section>
+ 
+<!-- THE REDESIGN -->
+
+<section class="band mint"><div class="wrap"><h2>The redesign</h2>
+<p class="text">A "Smart Log Your Hours" card on the home screen opens a suggested shift. 
+    Accept saves it. Edit opens the familiar form if the suggestion is wrong. I sketched it first, 
+    including how it behaves when the AI makes a mistake, then built mid-fi versions on top of real 
+    Workday screens.</p>
+
+<div class="pair"><figure class="figure"><div class="ph">
+    <span>Low-fidelity mockup of the suggestion flow</span><img src="port_photos/lofi.png" alt="Low-fidelity mockup of the suggestion flow"></div>
+        <figcaption>Lo-fi: the suggestion flow.</figcaption></figure><figure class="figure"><div class="ph">
+    <span>Low-fidelity mockup accounting for AI error</span><img src="port_photos/lofi_error.png" alt="Low-fidelity mockup accounting for AI error"></div>
+        <figcaption>Lo-fi: what happens when the suggestion is wrong.</figcaption></figure></div>
+<div class="pair"><figure class="figure"><div class="ph">
+    <span>Mid-fidelity mockup of accepting a suggestion</span><img src="port_photos/mid.png" alt="Mid-fidelity mockup of accepting a suggestion"></div>
+        <figcaption>Mid-fi: accepting a suggested shift.</figcaption></figure><figure class="figure"><div class="ph">
+    <span>Mid-fidelity mockup of editing a suggestion</span><img src="port_photos/mid_error.png" alt="Mid-fidelity mockup of editing a suggestion"></div>
+        <figcaption>Mid-fi: keeping the user in control with Edit.</figcaption></figure></div></div></section>
+
+
+<!-- MAKING THE CASE -->
+
+<section class="band"><div class="wrap"><h2>Making the case</h2>
+<p class="text">We pitched the feature for Workday to our class, covering each angle below.</p>
+
+<h3 style="margin-top:32px">Financial feasibility</h3>
+<div class="stats"><div class="stat"><b>$4.6B</b><span>Total market: global time tracking</span></div><div class="stat"><b>$540M</b><span>Serviceable market: hourly Workday users</span></div><div class="stat"><b>$24M</b><span>Obtainable market: early adopters</span></div><div class="stat dark"><b>18x</b><span>Estimated ROI</span></div></div>
+<p class="text" style="margin-top:18px">The inferred weekly hours also help companies with:</p>
+<div class="tags" style="margin-top:8px"><span class="tag">Budget planning</span><span class="tag">Staffing optimization</span><span class="tag">Labor cost forecasting</span></div>
+<p class="note">Market and ROI figures are our pitch estimates.</p>
+
+<h3 style="margin-top:44px">Technical feasibility</h3>
+<ol class="flow"><li class="stat">Built on existing Workday infrastructure</li><li class="arrow" aria-hidden="true">&rarr;</li><li class="stat">Calendar and scheduling APIs</li><li class="arrow" aria-hidden="true">&rarr;</li><li class="stat">Behavioral data automates time logging</li><li class="arrow" aria-hidden="true">&rarr;</li><li class="stat dark">About 4 months to onboard</li></ol>
+<div class="phases"><div><b>2 weeks</b>Calendar sign-in and data ingestion</div><div><b>2 to 3 weeks</b>Parsing the data</div><div><b>2 weeks</b>UI and backend connection</div><div><b>1 to 3 weeks</b>Testing and edge cases</div><div><b>2 months</b>Collecting data and training the algorithm</div></div>
+
+<div class="cols" style="margin-top:48px"><div><h3>Desire</h3><ul class="list"><li><strong>Workers:</strong> enter hours efficiently, avoid mistakes that need correcting later, and submit on time.</li><li><strong>Managers:</strong> faster approvals, anomalies flagged for review, and team analytics.</li><li><strong>Companies:</strong> data to predict labor cost, optimize staffing, and plan budgets.</li></ul></div>
+<div><h3>Impact on Workday</h3><ul class="list"><li><strong>Revenue growth:</strong> new platform value and paid AI features</li><li><strong>Retention:</strong> more daily reliance on Workday</li><li><strong>Efficiency:</strong> automates manual work and reduces errors</li><li><strong>Competitive edge:</strong> an AI-enabled tool that shows Workday is proactive</li></ul></div></div>
+</div></section>
+
+
+<!-- DESIGNING IT RESPONSIBLY -->
+
+<section class="band forest"><div class="wrap"><h2>Designing it responsibly</h2>
+<p class="text">Because the feature touches pay, we ran a FATE analysis (fairness, accountability, transparency, ethics).</p>
+<div class="cards4"><div>
+    <h3>Fairness</h3>
+        <p>Learns only from the user's own history, with no demographic or role-based assumptions.</p></div>
+<div>
+    <h3>Accountability</h3>
+        <p>Human confirmation is required, and there's a full audit trail for payroll compliance.</p></div>
+<div>
+    <h3>Transparency</h3>
+        <p>Suggestions are labeled "AI Suggestion" and show their basis, like "Last 4 weeks pattern."</p></div>
+<div>
+    <h3>Ethics</h3>
+        <p>No auto-submission, and the data is not used for performance surveillance.</p></div>
+    </div></div></section>
+ 
+
+<!-- HOW CRITIQUE SHAPED THE PITCH -->
+
+<section class="band mist"><div class="wrap cols"><div><h2>How critique shaped the pitch</h2>
+<p>At the midpoint critique we heard that the pitch needed a clearer story and sharper numbers. We:</p><ul class="list"><li>Chose a user-centered narrative, since happy users mean a happy company</li><li>Added back-of-the-napkin ROI calculations</li><li>Added a "How might we" question to refine the problem</li><li>Simplified the technical feasibility slide</li><li>Tied the visuals to Workday's colors</li><li>Wrote a concise script to stay under the time limit</li></ul></div>
+<div><h2>Personal Reflections</h2>
+    <p><strong>Working as a team.</strong> 
+        Compared to working alone on previous projects, ideas came faster but 
+        choosing one took longer. Coordinating, dividing work, and compromising strengthened the final result, 
+        and critique sessions showed us blind spots we couldn't see on our own.</p>
+    <p><strong>User behavior.</strong> 
+        Small inefficiencies compound when a task repeats weekly. Most workers don't want a feature-rich 
+        system; they want a fast one.</p>
+    <p><strong>Tradeoffs.</strong> 
+        Simplifying the workflow meant removing flexibility. I chose predictability over customization 
+        to reduce errors.</p>
+    <p><strong>Next time.</strong> 
+        I'd test with real student employees and measure time to completion and error rates.</p>
+</div></div></section>
+    
+
+<!-- BOTTOM -->
+<section class="band"><div class="wrap next">
+    <a class="btn line" href="aeu.html">Previous: Arts Excursions Unlimited</a>
+    <a class="btn solid" href="wekare.html">Next project: We Kare Bicycle</a></div></section>
+
+</main>
+
+
+
+<footer><div class="wrap"><small>&copy; <span id="year"></span> Emmanuela Osagie</small>
+    <ul><li><a href="https://www.linkedin.com/in/emmanuela-osagie">LinkedIn</a></li>
+        <li><a href="http://github.com/emmanuelaosagie">GitHub</a></li>
+        <li><a href="port_photos/Emmanuela-Osagie-Resume (4) copy.pdf">Resume</a></li><li><a href="mailto:eosagie@andrew.cmu.edu">eosagie@andrew.cmu.edu</a></li></ul></div></footer><script src="script.js"></script></body></html>

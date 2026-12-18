@@ -1,116 +1,78 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Your Name</title>
-  <meta name="description" content="CMU junior in Statistics &amp; Machine Learning and HCI, interested in front-end engineering and human-centered AI.">
-  <style>
-    :root {
-      --bg: #fbfbf9;
-      --text: #1c1d21;
-      --muted: #5c5f68;
-      --accent: #2b4bd6;
-      --rule: #dcdce0;
-    }
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg: #14151a;
-        --text: #ececf0;
-        --muted: #a0a3ad;
-        --accent: #8fa6ff;
-        --rule: #2e3038;
-      }
-    }
+<!doctype html><html lang="en"><head><title>Emmanuela Osagie | Portfolio</title><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Newsreader:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet"><link rel="stylesheet" href="styles.css">
+<meta name="description" content="Emmanuela Osagie, Carnegie Mellon student in Statistics and Machine Learning, interested in human-computer interaction."></head><body>
+<div class="hero">
+<header class="wrap"><nav class="nav" aria-label="Main"><a class="logo" href="index.html">Emmanuela Osagie</a><ul><li><a href="index.html#work">Work</a></li><li><a href="about.html">About</a></li></ul></nav></header>
+<div class="wrap"><div class="win-wrap"><div class="win-shadow"></div>
+<div class="win"><div class="win-bar" aria-hidden="true"><span></span><span></span><span></span></div>
 
-    * { box-sizing: border-box; }
+<div class="win-body">
+<h1>Hi, i'm <span class="ul">Emmanuela</span>.</h1>
+<p class="win-text">I study Statistics and Machine Learning at Carnegie Mellon, with an additional major in 
+    Human-Computer Interaction. I love exploring how data, design, and code come together to improve user 
+    experiences. Take a look at what I've built below.</p>
+</div>
 
-    html { -webkit-text-size-adjust: 100%; }
+</div></div>
+<!--  -->
+<div class="links"><a class="btn solid" href="#work">See my work</a><a class="btn line" href="about.html">About me</a></div></div></div>
+<main id="work" class="work"><div class="wrap"><h2>selected work</h2>
+<div class="grid">
 
-    body {
-      margin: 0;
-      background: var(--bg);
-      color: var(--text);
-      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-      line-height: 1.6;
-    }
+<a class="card" href="aeu.html">
+  <div class="card-bar"><i></i><i></i><i></i><span class="open">View project</span></div>
+  <div class="thumb t-sage"><img src="assets/aeu-thumb.jpg" alt="Arts Excursions Unlimited website on desktop and mobile"><span>AEU</span></div>
+  <div class="card-info">
+    <h3>Arts Excursions Unlimited</h3>
+    <p>A redesigned, accessible website for a Hazelwood arts organization, from wireframes to coded pages.</p>
+    <div class="tags"><span class="tag">Web design</span><span class="tag">HTML/CSS/JS</span></div>
+  </div>
+</a>
 
-    main {
-      max-width: 36rem;
-      margin: 0 auto;
-      padding: 4rem 1.5rem 3rem;
-    }
+<a class="card" href="workday.html">
+  <div class="card-bar"><i></i><i></i><i></i><span class="open">View project</span></div>
+  <div class="thumb t-forest"><img src="assets/workday-thumb.jpg" alt="Redesigned Workday time logging screens"><span>Workday</span></div>
+  <div class="card-info">
+    <h3>Workday Hour Logging Redesign</h3>
+    <p>A smart-suggestion redesign that turns weekly time entry into one confirmation.</p>
+    <div class="tags"><span class="tag">UX case study</span><span class="tag">Prototype</span></div>
+  </div>
+</a>
 
-    h1 {
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: clamp(2.25rem, 8vw, 3.25rem);
-      line-height: 1.1;
-      margin: 0 0 1rem;
-      letter-spacing: -0.01em;
-    }
 
-    .intro {
-      font-size: 1.15rem;
-      margin: 0 0 2rem;
-    }
+<a class="card" href="wekare.html">
+  <div class="card-bar"><i></i><i></i><i></i><span class="open">View project</span></div>
+  <div class="thumb t-sage"><img src="assets/kare-thumb.jpg" alt="Cardboard prototype of the We Kare e-bike dashboard"><span>We Kare</span></div>
+  <div class="card-info">
+    <h3>We Kare E-Bicycle</h3>
+    <p>A semi-autonomous e-bike with handlebar controls, a dashboard, and an app that lets riders capture photos without stopping.</p>
+    <div class="tags"><span class="tag">Product design</span><span class="tag">Prototyping</span></div>
+  </div>
+</a>
 
-    .links {
-      list-style: none;
-      padding: 0;
-      margin: 0 0 2.5rem;
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.5rem 1.5rem;
-    }
 
-    a {
-      color: var(--accent);
-      text-underline-offset: 0.2em;
-    }
+<div class="card soon" aria-hidden="true">
+  <div class="card-bar"><i></i><i></i><i></i></div>
+  <div class="thumb">More coming soon!</div>
+</div>
 
-    a:focus-visible {
-      outline: 3px solid var(--accent);
-      outline-offset: 3px;
-      border-radius: 2px;
-    }
 
-    .projects {
-      border-top: 1px solid var(--rule);
-      padding-top: 1.5rem;
-    }
 
-    .projects h2 {
-      font-size: 1.1rem;
-      margin: 0 0 0.5rem;
-    }
+</div></div>
+</main>
 
-    .projects p {
-      margin: 0;
-      color: var(--muted);
-    }
-  </style>
-</head>
-<body>
-  <main>
-    <h1>Emmanuela Osagie</h1>
 
-    <p class="intro">
-      I’m a junior at Carnegie Mellon studying Statistics &amp; Machine Learning
-      with an additional major in Human-Computer Interaction. I’m interested in front-end engineering, 
-      user-centered design and research, and human-centered AI.
-    </p>
 
-    <ul class="links">
-      <li><a href="https://drive.google.com/file/d/1tOBRllqw8KheBiLuLLgEgZG7HfXqrTtp/view?usp=sharing">Resume (PDF)</a></li>
-      <li><a href="https://www.linkedin.com/in/your-linkedin/">LinkedIn</a></li>
-      <li><a href="https://github.com/yourusername">GitHub</a></li>
-      <li><a href="mailto:emmaosagie123@gmail.com">emmaosagie123@gmail.com</a></li>
-    </ul>
 
-    <section class="projects">
-      <h2>Projects</h2>
-      <p>Project write-ups are coming soon. Check back later this month.</p>
-    </section>
-  </main>
-</body>
-</html>
+
+
+
+
+
+
+
+
+<footer><div class="wrap"><small>&copy; <span id="year"></span> Emmanuela Osagie</small><ul>
+  <li><a href="https://www.linkedin.com/in/emmanuela-osagie">LinkedIn</a></li>
+  <li><a href="http://github.com/emmanuelaosagie">GitHub</a></li>
+  <li><a href="port_photos/Emmanuela-Osagie-Resume (4) copy.pdf">Resume</a></li>
+  <li><a href="mailto:eosagie@andrew.cmu.edu">eosagie@andrew.cmu.edu</a></li></ul></div></footer><script src="script.js"></script></body></html>
